@@ -1,6 +1,11 @@
 import os
 
-ENTRY = "By the end of 2027 agents will ship better everyday apps, because they test the boring edge cases humans keep promising to check tomorrow."
+PARTS = [
+    "By the end of 2027 agents will ship better everyday apps, ",
+    "because they test the boring edge cases humans keep ",
+    "promising to check tomorrow.",
+]
+ENTRY = "".join(PARTS)
 
 
 def emit_entry():
